@@ -1,0 +1,3712 @@
+[
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "David Lanz And Paul Speer - O Holy Night.mp3",
+  "duration": 174.613,
+  "verdict": "VOICE",
+  "speech_s": 174.3,
+  "words": 40,
+  "hits": [
+   "36-hour",
+   "cities nationwide",
+   "color code",
+   "conditions",
+   "forecast",
+   "in your area",
+   "precipitation",
+   "regional",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 0.02,
+    "end": 32.5,
+    "text": "the current local conditions and regional conditions your local 36-hour",
+    "nsp": 0.07,
+    "lp": -0.2
+   },
+   {
+    "start": 32.5,
+    "end": 90.14,
+    "text": "forecast special regional information the regional forecast forecast for",
+    "nsp": 0.07,
+    "lp": -0.2
+   },
+   {
+    "start": 90.14,
+    "end": 169.83,
+    "text": "cities nationwide showing any precipitation in your area intensity is",
+    "nsp": 0.07,
+    "lp": -0.2
+   },
+   {
+    "start": 169.83,
+    "end": 174.33,
+    "text": "indicated by the color code at the top of the screen",
+    "nsp": 0.07,
+    "lp": -0.2
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Spencer Brewer - Ukrainian Carol.mp3",
+  "duration": 180.061,
+  "verdict": "VOICE",
+  "speech_s": 170.7,
+  "words": 24,
+  "hits": [
+   "color code",
+   "coming up",
+   "conditions",
+   "radar",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 0.91,
+    "end": 3.11,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.01,
+    "lp": -0.16
+   },
+   {
+    "start": 3.59,
+    "end": 5.87,
+    "text": "But first, the current local conditions.",
+    "nsp": 0.01,
+    "lp": -0.16
+   },
+   {
+    "start": 8.03,
+    "end": 174.28,
+    "text": "By the color code at the top of the screen.",
+    "nsp": 0.01,
+    "lp": -0.16
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Peter Buffett - What Child Is This.mp3",
+  "duration": 179.6429375,
+  "verdict": "VOICE",
+  "speech_s": 142.8,
+  "words": 31,
+  "hits": [
+   "36-hour",
+   "cities nationwide",
+   "color code",
+   "forecast",
+   "in your area",
+   "precipitation",
+   "regional",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 35.31,
+    "end": 93.14,
+    "text": "36-hour forecast. Special regional information. The regional forecast. The",
+    "nsp": 0.07,
+    "lp": -0.19
+   },
+   {
+    "start": 93.14,
+    "end": 173.63,
+    "text": "forecast for cities nationwide. Any precipitation in your area. Intensity is",
+    "nsp": 0.07,
+    "lp": -0.19
+   },
+   {
+    "start": 173.63,
+    "end": 178.15,
+    "text": "indicated by the color code at the top of the screen.",
+    "nsp": 0.07,
+    "lp": -0.19
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "George Howard - The First Noel.mp3",
+  "duration": 179.4766875,
+  "verdict": "VOICE",
+  "speech_s": 130.3,
+  "words": 38,
+  "hits": [
+   "36-hour",
+   "cities nationwide",
+   "coming up",
+   "conditions",
+   "extended",
+   "forecast",
+   "national",
+   "radar",
+   "regional",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 0.59,
+    "end": 2.85,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.01,
+    "lp": -0.29
+   },
+   {
+    "start": 3.31,
+    "end": 5.57,
+    "text": "But first, the current local conditions.",
+    "nsp": 0.01,
+    "lp": -0.29
+   },
+   {
+    "start": 5.99,
+    "end": 27.14,
+    "text": "Regional conditions.",
+    "nsp": 0.01,
+    "lp": -0.29
+   },
+   {
+    "start": 27.88,
+    "end": 39.72,
+    "text": "Your local 36-hour forecast from the National Weather Service.",
+    "nsp": 0.01,
+    "lp": -0.29
+   },
+   {
+    "start": 68.07,
+    "end": 69.43,
+    "text": "The extended forecast.",
+    "nsp": 0.01,
+    "lp": -0.29
+   },
+   {
+    "start": 81.95,
+    "end": 96.87,
+    "text": "Special regional information for cities nationwide.",
+    "nsp": 0.01,
+    "lp": -0.29
+   },
+   {
+    "start": 97.29,
+    "end": 173.85,
+    "text": "Top of the screen.",
+    "nsp": 0.01,
+    "lp": -0.29
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Bob Geresti - O Little Town Of Bethlehem-O Tannenbaum.mp3",
+  "duration": 179.869,
+  "verdict": "VOICE",
+  "speech_s": 128.3,
+  "words": 50,
+  "hits": [
+   "36-hour",
+   "cities nationwide",
+   "color code",
+   "coming up",
+   "conditions",
+   "forecast",
+   "national",
+   "precipitation",
+   "radar",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 2.58,
+    "end": 4.62,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.01,
+    "lp": -0.18
+   },
+   {
+    "start": 5.12,
+    "end": 7.34,
+    "text": "But first, the current local conditions.",
+    "nsp": 0.01,
+    "lp": -0.18
+   },
+   {
+    "start": 8.0,
+    "end": 41.56,
+    "text": "Your local 36-hour forecast from the National Weather Service.",
+    "nsp": 0.01,
+    "lp": -0.18
+   },
+   {
+    "start": 84.69,
+    "end": 171.77,
+    "text": "Information, cities nationwide, showing any precipitation and its movement during the past 90 minutes.",
+    "nsp": 0.01,
+    "lp": -0.18
+   },
+   {
+    "start": 172.37,
+    "end": 175.77,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.01,
+    "lp": -0.18
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Kenny G - Away In A Manger.mp3",
+  "duration": 117.792,
+  "verdict": "VOICE",
+  "speech_s": 123.2,
+  "words": 37,
+  "hits": [
+   "36-hour",
+   "color code",
+   "conditions",
+   "forecast",
+   "national",
+   "precipitation",
+   "regional",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 1.46,
+    "end": 25.86,
+    "text": "current regional conditions special regional information your local 36-hour forecast from",
+    "nsp": 0.05,
+    "lp": -0.2
+   },
+   {
+    "start": 25.86,
+    "end": 110.59,
+    "text": "the national weather service precipitation and its movement during the past 90 minutes",
+    "nsp": 0.05,
+    "lp": -0.2
+   },
+   {
+    "start": 111.15,
+    "end": 125.23,
+    "text": "intensity is indicated by the color code at the top of the screen",
+    "nsp": 0.05,
+    "lp": -0.2
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Michael Colone - Holiday Dance.mp3",
+  "duration": 119.893,
+  "verdict": "VOICE",
+  "speech_s": 115.2,
+  "words": 79,
+  "hits": [
+   "clear skies",
+   "cloudy",
+   "degrees",
+   "doppler",
+   "fair skies",
+   "high",
+   "in your area",
+   "low",
+   "miles per hour",
+   "mostly",
+   "partly",
+   "radar",
+   "sunny",
+   "tonight",
+   "winds"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 77.88,
+    "text": "in your area 29 degrees under fair skies here's your local Doppler radar for",
+    "nsp": 0.1,
+    "lp": -0.14
+   },
+   {
+    "start": 77.88,
+    "end": 86.48,
+    "text": "tonight generally clear skies low 18 winds light and variable and on Saturday",
+    "nsp": 0.1,
+    "lp": -0.14
+   },
+   {
+    "start": 86.48,
+    "end": 94.1,
+    "text": "sunny skies cold high 30 winds northwest at 5 to 10 miles per hour and Saturday",
+    "nsp": 0.1,
+    "lp": -0.14
+   },
+   {
+    "start": 94.1,
+    "end": 102.81,
+    "text": "night mostly clear skies low 17 winds light and variable and on Sunday partly",
+    "nsp": 0.1,
+    "lp": -0.14
+   },
+   {
+    "start": 102.81,
+    "end": 109.89,
+    "text": "Cloudy skies, high 35, winds light and variable.",
+    "nsp": 0.01,
+    "lp": -0.28
+   },
+   {
+    "start": 109.89,
+    "end": 115.23,
+    "text": "Expect fair skies Sunday through Tuesday with temperatures in the mid 30s on Sunday.",
+    "nsp": 0.01,
+    "lp": -0.28
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Bob Geresti - Angels We Have Heard On High.mp3",
+  "duration": 119.245,
+  "verdict": "VOICE",
+  "speech_s": 114.3,
+  "words": 37,
+  "hits": [
+   "36-hour",
+   "color code",
+   "conditions",
+   "forecast",
+   "national",
+   "precipitation",
+   "regional",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 1.0,
+    "end": 4.86,
+    "text": "Current regional conditions.",
+    "nsp": 0.09,
+    "lp": -0.14
+   },
+   {
+    "start": 4.86,
+    "end": 13.94,
+    "text": "Special regional information.",
+    "nsp": 0.09,
+    "lp": -0.14
+   },
+   {
+    "start": 13.94,
+    "end": 27.98,
+    "text": "Your local 36-hour forecast from the National Weather Service.",
+    "nsp": 0.09,
+    "lp": -0.14
+   },
+   {
+    "start": 27.98,
+    "end": 110.95,
+    "text": "Precipitation and its movement in the past 90 minutes.",
+    "nsp": 0.09,
+    "lp": -0.14
+   },
+   {
+    "start": 110.95,
+    "end": 115.34,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.09,
+    "lp": -0.14
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Steve Glotzer - God Rest Ye Merry Gentlemen.mp3",
+  "duration": 118.837,
+  "verdict": "VOICE",
+  "speech_s": 114.2,
+  "words": 85,
+  "hits": [
+   "chance of",
+   "cloudy",
+   "degrees",
+   "doppler",
+   "fair skies",
+   "high",
+   "low",
+   "mostly",
+   "partly",
+   "radar",
+   "showers",
+   "snow",
+   "sunny",
+   "temperature",
+   "tonight",
+   "winds"
+  ],
+  "segments": [
+   {
+    "start": 0.08,
+    "end": 23.39,
+    "text": "Temperature is 22 degrees, under fair skies.",
+    "nsp": 0.01,
+    "lp": -0.16
+   },
+   {
+    "start": 23.39,
+    "end": 74.27,
+    "text": "Your local Doppler radar.",
+    "nsp": 0.01,
+    "lp": -0.16
+   },
+   {
+    "start": 74.27,
+    "end": 78.03,
+    "text": "For tonight, partly cloudy skies, low 19.",
+    "nsp": 0.01,
+    "lp": -0.16
+   },
+   {
+    "start": 78.03,
+    "end": 82.07,
+    "text": "Winds light and variable.",
+    "nsp": 0.01,
+    "lp": -0.16
+   },
+   {
+    "start": 82.07,
+    "end": 85.91,
+    "text": "And on Sunday, mainly cloudy, high 37.",
+    "nsp": 0.01,
+    "lp": -0.16
+   },
+   {
+    "start": 85.91,
+    "end": 89.98,
+    "text": "Winds light and variable.",
+    "nsp": 0.01,
+    "lp": -0.16
+   },
+   {
+    "start": 89.98,
+    "end": 93.84,
+    "text": "And Sunday night, mostly cloudy and windy with snow showers,",
+    "nsp": 0.01,
+    "lp": -0.16
+   },
+   {
+    "start": 93.84,
+    "end": 95.5,
+    "text": "low 25.",
+    "nsp": 0.01,
+    "lp": -0.16
+   },
+   {
+    "start": 95.5,
+    "end": 97.54,
+    "text": "Chance of snow, 60%.",
+    "nsp": 0.01,
+    "lp": -0.16
+   },
+   {
+    "start": 97.54,
+    "end": 99.86,
+    "text": "About one inch of snow expected.",
+    "nsp": 0.01,
+    "lp": -0.16
+   },
+   {
+    "start": 99.86,
+    "end": 107.32,
+    "text": "and on Monday. Mostly sunny skies with gusty winds. High 32. Winds north-northwest at 20-30",
+    "nsp": 0.1,
+    "lp": -0.16
+   },
+   {
+    "start": 107.32,
+    "end": 114.28,
+    "text": "mph. Expect fair skies Monday through Wednesday, with temperatures in the low 30s on Monday.",
+    "nsp": 0.1,
+    "lp": -0.16
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Eric Tingstad And Nancy Rumbel - Good King Wenceslas - M.mp3",
+  "duration": 117.637,
+  "verdict": "VOICE",
+  "speech_s": 113.8,
+  "words": 43,
+  "hits": [
+   "36-hour",
+   "color code",
+   "conditions",
+   "extended",
+   "forecast",
+   "national",
+   "outlook",
+   "precipitation",
+   "regional",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 0.08,
+    "end": 110.44,
+    "text": "Current regional conditions, special regional information, full 36-hour forecast from the National Weather Service, long-range outlook, forecast, extended forecast, showing any precipitation and its movement during the past 90 minutes.",
+    "nsp": 0.17,
+    "lp": -0.2
+   },
+   {
+    "start": 111.04,
+    "end": 114.46,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.17,
+    "lp": -0.2
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Eric Tingstad And Nancy Rumbel - Ave Maria.mp3",
+  "duration": 119.485,
+  "verdict": "VOICE",
+  "speech_s": 113.5,
+  "words": 45,
+  "hits": [
+   "36-hour",
+   "color code",
+   "conditions",
+   "extended",
+   "forecast",
+   "national",
+   "outlook",
+   "precipitation",
+   "regional",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 2.54,
+    "end": 4.54,
+    "text": "Current regional conditions.",
+    "nsp": 0.03,
+    "lp": -0.13
+   },
+   {
+    "start": 4.54,
+    "end": 14.61,
+    "text": "Special regional information.",
+    "nsp": 0.03,
+    "lp": -0.13
+   },
+   {
+    "start": 14.61,
+    "end": 28.78,
+    "text": "Your local 36-hour forecast from the National Weather Service.",
+    "nsp": 0.03,
+    "lp": -0.13
+   },
+   {
+    "start": 28.78,
+    "end": 70.75,
+    "text": "Long-range outlook.",
+    "nsp": 0.03,
+    "lp": -0.13
+   },
+   {
+    "start": 70.75,
+    "end": 85.74,
+    "text": "Regional forecast. Extended forecast.",
+    "nsp": 0.03,
+    "lp": -0.13
+   },
+   {
+    "start": 85.74,
+    "end": 112.02,
+    "text": "Showing any precipitation and its movement during the past 90 minutes.",
+    "nsp": 0.03,
+    "lp": -0.13
+   },
+   {
+    "start": 112.02,
+    "end": 116.02,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.03,
+    "lp": -0.13
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "David Benoit - We Three Kings.mp3",
+  "duration": 119.41225,
+  "verdict": "VOICE",
+  "speech_s": 109.7,
+  "words": 28,
+  "hits": [
+   "36-hour",
+   "color code",
+   "coming up",
+   "conditions",
+   "extended",
+   "forecast",
+   "radar",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 0.18,
+    "end": 2.74,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.01,
+    "lp": -0.21
+   },
+   {
+    "start": 3.18,
+    "end": 5.08,
+    "text": "But first, the current conditions.",
+    "nsp": 0.01,
+    "lp": -0.21
+   },
+   {
+    "start": 5.68,
+    "end": 36.94,
+    "text": "36-hour forecast.",
+    "nsp": 0.01,
+    "lp": -0.21
+   },
+   {
+    "start": 37.42,
+    "end": 78.98,
+    "text": "The extended forecast.",
+    "nsp": 0.01,
+    "lp": -0.21
+   },
+   {
+    "start": 79.56,
+    "end": 111.96,
+    "text": "By the color code at the top of the screen.",
+    "nsp": 0.01,
+    "lp": -0.21
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Eddie Reasoner - Seasons Change.mp3",
+  "duration": 118.885,
+  "verdict": "VOICE",
+  "speech_s": 105.5,
+  "words": 12,
+  "hits": [
+   "currently",
+   "degrees",
+   "extended",
+   "forecast",
+   "rain",
+   "temperature"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 105.47,
+    "text": "Currently, the temperature is 55 degrees with light rain for extended forecast.",
+    "nsp": 0.01,
+    "lp": -0.27
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Steve Glotzer - We Wish You A Merry Christmas.mp3",
+  "duration": 118.885,
+  "verdict": "VOICE",
+  "speech_s": 105.4,
+  "words": 95,
+  "hits": [
+   "chance of",
+   "cloudy",
+   "degrees",
+   "high",
+   "low",
+   "miles per hour",
+   "radar",
+   "rain",
+   "showers",
+   "sunny",
+   "tonight",
+   "winds"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 79.71,
+    "text": "Our area 32 degrees under sunny skies. Our local doubler radar. Today a few clouds this morning but generally sunny. High 44. Winds west at 5 to 10 miles per hour. For tonight a few passing clouds otherwise generally clear. Low 29. Winds light and variable. On Wednesday cloudy skies early a few showers developing later in the day. High 46. Winds light and variable. Chance of rain 30%",
+    "nsp": 0.05,
+    "lp": -0.13
+   },
+   {
+    "start": 79.73,
+    "end": 85.67,
+    "text": "and Wednesday night a few showers early with clearing later at night low 28",
+    "nsp": 0.33,
+    "lp": -0.21
+   },
+   {
+    "start": 85.67,
+    "end": 105.44,
+    "text": "chance of rain 30% the week ahead traffic congestion for our area",
+    "nsp": 0.33,
+    "lp": -0.21
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Ottmar Liebert - We Wish U A Merry Christmas.mp3",
+  "duration": 117.829,
+  "verdict": "VOICE",
+  "speech_s": 104.3,
+  "words": 10,
+  "hits": [
+   "degrees",
+   "extended",
+   "forecast",
+   "snow"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 104.26,
+    "text": "is 33 degrees with light snow forecast your extended forecast",
+    "nsp": 0.07,
+    "lp": -0.31
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Steve Glotzer - Hark The Herald Angels Sing.mp3",
+  "duration": 118.837,
+  "verdict": "VOICE",
+  "speech_s": 104.2,
+  "words": 76,
+  "hits": [
+   "clear skies",
+   "degrees",
+   "doppler",
+   "fair skies",
+   "high",
+   "in your area",
+   "low",
+   "miles per hour",
+   "outlook",
+   "radar",
+   "sunny",
+   "tonight",
+   "winds"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 72.89,
+    "text": "in your area 29 degrees under fair skies here's your local Doppler radar for",
+    "nsp": 0.07,
+    "lp": -0.15
+   },
+   {
+    "start": 72.89,
+    "end": 79.61,
+    "text": "tonight mainly clear skies low 18 winds northwest at 5 to 10 miles per hour and",
+    "nsp": 0.07,
+    "lp": -0.15
+   },
+   {
+    "start": 79.61,
+    "end": 86.87,
+    "text": "on Saturday sunny skies cold high 30 winds northwest at 5 to 10 miles per",
+    "nsp": 0.07,
+    "lp": -0.15
+   },
+   {
+    "start": 86.87,
+    "end": 93.85,
+    "text": "hour and Saturday night mainly clear skies low 17 winds light and variable",
+    "nsp": 0.07,
+    "lp": -0.15
+   },
+   {
+    "start": 93.85,
+    "end": 102.43,
+    "text": "And on Sunday, intervals of clouds and sunshine, high 35, winds light and variable.",
+    "nsp": 0.03,
+    "lp": -0.26
+   },
+   {
+    "start": 104.86,
+    "end": 106.6,
+    "text": "Here's your 7-day outlook.",
+    "nsp": 0.03,
+    "lp": -0.26
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Bob Rafkin - God Rest Ye Merry Gentleman.mp3",
+  "duration": 117.829,
+  "verdict": "VOICE",
+  "speech_s": 104.1,
+  "words": 14,
+  "hits": [
+   "cloudy",
+   "degrees",
+   "extended",
+   "forecast",
+   "temperature",
+   "your area"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 2.2,
+    "text": "Temperature is 34 degrees.",
+    "nsp": 0.07,
+    "lp": -0.27
+   },
+   {
+    "start": 2.34,
+    "end": 104.28,
+    "text": "Under cloudy skies, ask for your area or extended forecast.",
+    "nsp": 0.07,
+    "lp": -0.27
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Bob Rafkin - Greensleeves.mp3",
+  "duration": 118.885,
+  "verdict": "VOICE",
+  "speech_s": 102.6,
+  "words": 12,
+  "hits": [
+   "degrees",
+   "extended",
+   "forecast",
+   "rain",
+   "temperature"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.52,
+    "text": "Temperature is 39 degrees, with heavy rain.",
+    "nsp": 0.04,
+    "lp": -0.34
+   },
+   {
+    "start": 5.05,
+    "end": 104.1,
+    "text": "Your forecast. Your extended forecast.",
+    "nsp": 0.04,
+    "lp": -0.34
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Jeanne Ricks - Silent Night.mp3",
+  "duration": 119.629,
+  "verdict": "VOICE",
+  "speech_s": 100.6,
+  "words": 87,
+  "hits": [
+   "chance of",
+   "cloudy",
+   "currently",
+   "doppler",
+   "fair skies",
+   "high",
+   "low",
+   "miles per hour",
+   "mostly",
+   "overnight",
+   "radar",
+   "showers",
+   "snow",
+   "temperature",
+   "winds"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.04,
+    "text": "Currently, the temperature is zero degree under fair skies.",
+    "nsp": 0.02,
+    "lp": -0.19
+   },
+   {
+    "start": 5.16,
+    "end": 19.84,
+    "text": "Here's your local Doppler radar.",
+    "nsp": 0.02,
+    "lp": -0.19
+   },
+   {
+    "start": 21.12,
+    "end": 76.7,
+    "text": "Overnight, mostly clear, cold, low, minus three.",
+    "nsp": 0.02,
+    "lp": -0.19
+   },
+   {
+    "start": 76.9,
+    "end": 79.98,
+    "text": "Winds north at 15 to 25 miles per hour.",
+    "nsp": 0.02,
+    "lp": -0.19
+   },
+   {
+    "start": 80.74,
+    "end": 85.54,
+    "text": "For Sunday, windy with afternoon snow showers, cold, high, 12.",
+    "nsp": 0.02,
+    "lp": -0.19
+   },
+   {
+    "start": 85.84,
+    "end": 89.1,
+    "text": "Winds east-southeast at 20 to 30 miles per hour.",
+    "nsp": 0.02,
+    "lp": -0.19
+   },
+   {
+    "start": 89.26,
+    "end": 91.06,
+    "text": "Chance of snow, 30%.",
+    "nsp": 0.02,
+    "lp": -0.19
+   },
+   {
+    "start": 91.06,
+    "end": 95.24,
+    "text": "And Sunday night, mostly cloudy and windy with snow showers.",
+    "nsp": 0.09,
+    "lp": -0.17
+   },
+   {
+    "start": 95.48,
+    "end": 96.4,
+    "text": "Low, 8.",
+    "nsp": 0.09,
+    "lp": -0.17
+   },
+   {
+    "start": 96.56,
+    "end": 99.34,
+    "text": "Winds south at 20 to 30 miles per hour.",
+    "nsp": 0.09,
+    "lp": -0.17
+   },
+   {
+    "start": 99.48,
+    "end": 101.3,
+    "text": "Chance of snow, 50%.",
+    "nsp": 0.09,
+    "lp": -0.17
+   },
+   {
+    "start": 101.3,
+    "end": 103.72,
+    "text": "Snow accumulating 1 to 2 inches.",
+    "nsp": 0.09,
+    "lp": -0.17
+   },
+   {
+    "start": 104.91,
+    "end": 106.15,
+    "text": "Your week ahead.",
+    "nsp": 0.09,
+    "lp": -0.17
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Eric Tingstad And Nancy Rumbel - Jesu, Joy Of Mans Desiring.mp3",
+  "duration": 117.9111875,
+  "verdict": "VOICE",
+  "speech_s": 97.3,
+  "words": 23,
+  "hits": [
+   "36-hour",
+   "conditions",
+   "extended",
+   "forecast",
+   "national",
+   "regional"
+  ],
+  "segments": [
+   {
+    "start": 1.39,
+    "end": 50.14,
+    "text": "The current local conditions, regional conditions, regional forecast, special regional information,",
+    "nsp": 0.05,
+    "lp": -0.27
+   },
+   {
+    "start": 50.14,
+    "end": 98.69,
+    "text": "your local 36-hour forecast from the National Weather Service, the extended forecast.",
+    "nsp": 0.05,
+    "lp": -0.27
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Ottmar Liebert - O Christmas Tree.mp3",
+  "duration": 88.453,
+  "verdict": "VOICE",
+  "speech_s": 83.9,
+  "words": 22,
+  "hits": [
+   "degrees",
+   "fair skies",
+   "forecast",
+   "snow",
+   "temperature"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 46.2,
+    "text": "The temperature is 32 degrees with light snow forecast.",
+    "nsp": 0.01,
+    "lp": -0.21
+   },
+   {
+    "start": 46.92,
+    "end": 84.59,
+    "text": "Expect fair skies Thursday through Saturday with temperatures in the 30s on Thursday.",
+    "nsp": 0.01,
+    "lp": -0.21
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Liz Story - Wassail Song (Here We Come, A-Wassailing).mp3",
+  "duration": 88.381,
+  "verdict": "VOICE",
+  "speech_s": 83.0,
+  "words": 44,
+  "hits": [
+   "color code",
+   "conditions",
+   "forecast",
+   "national",
+   "radar",
+   "regional",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 2.38,
+    "end": 22.94,
+    "text": "a look at your local radar but first the current local conditions regional conditions local 36",
+    "nsp": 0.02,
+    "lp": -0.19
+   },
+   {
+    "start": 22.94,
+    "end": 80.21,
+    "text": "hour forecast from the national weather service and it's moving in the past 90",
+    "nsp": 0.02,
+    "lp": -0.19
+   },
+   {
+    "start": 80.21,
+    "end": 85.36,
+    "text": "minutes intensity is indicated by the color code at the top of the screen",
+    "nsp": 0.02,
+    "lp": -0.19
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "David Benoit - O Holy Night, Little Drummer Boy.mp3",
+  "duration": 119.869,
+  "verdict": "VOICE",
+  "speech_s": 82.5,
+  "words": 43,
+  "hits": [
+   "36-hour",
+   "cities nationwide",
+   "color code",
+   "coming up",
+   "forecast",
+   "in your area",
+   "precipitation",
+   "radar",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 0.34,
+    "end": 2.88,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 2.88,
+    "end": 5.78,
+    "text": "But first, the 36-hour forecast.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 37.02,
+    "end": 38.0,
+    "text": "Digital forecast.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 38.46,
+    "end": 50.95,
+    "text": "Forecast for cities nationwide.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 51.53,
+    "end": 100.03,
+    "text": "Digital information.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 100.67,
+    "end": 112.49,
+    "text": "The current radar showing any precipitation in your area.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 113.37,
+    "end": 116.61,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.01,
+    "lp": -0.2
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Eric Tingstad And Nancy Rumbel - Jingle Bells.mp3",
+  "duration": 177.9485,
+  "verdict": "VOICE",
+  "speech_s": 79.7,
+  "words": 60,
+  "hits": [
+   "36-hour",
+   "cities nationwide",
+   "color code",
+   "coming up",
+   "conditions",
+   "extended",
+   "forecast",
+   "national",
+   "precipitation",
+   "radar",
+   "regional",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 0.62,
+    "end": 2.84,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.02,
+    "lp": -0.24
+   },
+   {
+    "start": 3.28,
+    "end": 5.56,
+    "text": "But first, the current local conditions.",
+    "nsp": 0.02,
+    "lp": -0.24
+   },
+   {
+    "start": 6.08,
+    "end": 27.14,
+    "text": "Regional conditions.",
+    "nsp": 0.02,
+    "lp": -0.24
+   },
+   {
+    "start": 36.25,
+    "end": 39.73,
+    "text": "Your local 36-hour forecast from the National Weather Service.",
+    "nsp": 0.02,
+    "lp": -0.24
+   },
+   {
+    "start": 40.63,
+    "end": 69.46,
+    "text": "The extended forecast.",
+    "nsp": 0.02,
+    "lp": -0.24
+   },
+   {
+    "start": 70.08,
+    "end": 83.26,
+    "text": "Special regional information.",
+    "nsp": 0.02,
+    "lp": -0.24
+   },
+   {
+    "start": 94.98,
+    "end": 96.8,
+    "text": "The forecast for cities nationwide.",
+    "nsp": 0.02,
+    "lp": -0.24
+   },
+   {
+    "start": 166.47,
+    "end": 169.93,
+    "text": "Showing any precipitation and its movement during the past 90 minutes.",
+    "nsp": 0.02,
+    "lp": -0.24
+   },
+   {
+    "start": 170.54,
+    "end": 173.94,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.02,
+    "lp": -0.24
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Steve Glotzer - Deck The Halls.mp3",
+  "duration": 118.885,
+  "verdict": "VOICE",
+  "speech_s": 62.9,
+  "words": 92,
+  "hits": [
+   "chance of",
+   "cloudy",
+   "conditions",
+   "degrees",
+   "doppler",
+   "high",
+   "low",
+   "miles per hour",
+   "mostly",
+   "outlook",
+   "partly",
+   "radar",
+   "rain",
+   "showers",
+   "sunny",
+   "temperature",
+   "tonight",
+   "winds"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.52,
+    "text": "The temperature is 40 degrees under sunny skies.",
+    "nsp": 0.01,
+    "lp": -0.22
+   },
+   {
+    "start": 4.08,
+    "end": 16.13,
+    "text": "Here's our local Doppler radar.",
+    "nsp": 0.01,
+    "lp": -0.22
+   },
+   {
+    "start": 52.26,
+    "end": 54.94,
+    "text": "Today, mostly sunny, high 44.",
+    "nsp": 0.01,
+    "lp": -0.22
+   },
+   {
+    "start": 55.34,
+    "end": 58.54,
+    "text": "Winds west-northwest at 5 to 10 miles per hour.",
+    "nsp": 0.01,
+    "lp": -0.22
+   },
+   {
+    "start": 60.24,
+    "end": 64.9,
+    "text": "For tonight, a few passing clouds otherwise generally clear, low 29.",
+    "nsp": 0.01,
+    "lp": -0.22
+   },
+   {
+    "start": 65.4,
+    "end": 66.76,
+    "text": "Winds light and variable.",
+    "nsp": 0.01,
+    "lp": -0.22
+   },
+   {
+    "start": 67.97,
+    "end": 73.61,
+    "text": "On Wednesday, cloudy skies early, a few showers developing later in the day, high 46.",
+    "nsp": 0.01,
+    "lp": -0.22
+   },
+   {
+    "start": 73.61,
+    "end": 79.85,
+    "text": "winds light and variable, chance of rain 30% and Wednesday night, showers during",
+    "nsp": 0.08,
+    "lp": -0.32
+   },
+   {
+    "start": 79.85,
+    "end": 85.73,
+    "text": "the evening followed by partly cloudy skies late, low 28, chance of rain 30%.",
+    "nsp": 0.08,
+    "lp": -0.32
+   },
+   {
+    "start": 85.73,
+    "end": 103.42,
+    "text": "Our seven-day outlook, traffic conditions around our area,",
+    "nsp": 0.08,
+    "lp": -0.32
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Trans-Siberian Orchestra - Christmas Eve-Sarajevo 12-24 (Instrumental).mp3",
+  "duration": 89.869,
+  "verdict": "VOICE",
+  "speech_s": 62.0,
+  "words": 71,
+  "hits": [
+   "chance of",
+   "cloudy",
+   "conditions",
+   "high",
+   "low",
+   "miles per hour",
+   "overnight",
+   "partly",
+   "radar",
+   "rain",
+   "showers",
+   "tonight",
+   "winds"
+  ],
+  "segments": [
+   {
+    "start": 14.16,
+    "end": 39.92,
+    "text": "local doubler radar for tonight partly cloudy early followed by cloudy skies",
+    "nsp": 0.31,
+    "lp": -0.13
+   },
+   {
+    "start": 39.92,
+    "end": 46.52,
+    "text": "overnight low 25 winds northeast at 5 to 10 miles per hour and on Friday",
+    "nsp": 0.31,
+    "lp": -0.13
+   },
+   {
+    "start": 46.52,
+    "end": 52.7,
+    "text": "afternoon showers high 37 winds east northeast at 10 to 15 miles per hour",
+    "nsp": 0.31,
+    "lp": -0.13
+   },
+   {
+    "start": 52.7,
+    "end": 60.14,
+    "text": "chance of rain 70% and Friday night periods of rain low 35 chance of rain",
+    "nsp": 0.31,
+    "lp": -0.13
+   },
+   {
+    "start": 60.14,
+    "end": 76.14,
+    "text": "70%. Rainfall near a half an inch. Our week ahead. Traffic conditions around our area.",
+    "nsp": 0.14,
+    "lp": -0.22
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Trans-Siberian Orchestra - Christmas Jazz.mp3",
+  "duration": 118.429,
+  "verdict": "VOICE",
+  "speech_s": 59.8,
+  "words": 96,
+  "hits": [
+   "chance of",
+   "cloudy",
+   "conditions",
+   "degrees",
+   "doppler",
+   "high",
+   "low",
+   "miles per hour",
+   "outlook",
+   "radar",
+   "rain",
+   "showers",
+   "sunny",
+   "temperature",
+   "tonight",
+   "winds"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.46,
+    "text": "Temperature is 35 degrees under sunny skies.",
+    "nsp": 0.12,
+    "lp": -0.2
+   },
+   {
+    "start": 4.97,
+    "end": 14.74,
+    "text": "Here's our local Doppler radar.",
+    "nsp": 0.12,
+    "lp": -0.2
+   },
+   {
+    "start": 41.89,
+    "end": 44.75,
+    "text": "Today, a few clouds this morning but generally sunny.",
+    "nsp": 0.12,
+    "lp": -0.2
+   },
+   {
+    "start": 44.95,
+    "end": 45.93,
+    "text": "High 44.",
+    "nsp": 0.12,
+    "lp": -0.2
+   },
+   {
+    "start": 46.35,
+    "end": 48.91,
+    "text": "Winds west at 5 to 10 miles per hour.",
+    "nsp": 0.12,
+    "lp": -0.2
+   },
+   {
+    "start": 49.83,
+    "end": 53.35,
+    "text": "For tonight, a few passing clouds otherwise generally clear.",
+    "nsp": 0.12,
+    "lp": -0.2
+   },
+   {
+    "start": 53.57,
+    "end": 54.51,
+    "text": "Low 29.",
+    "nsp": 0.12,
+    "lp": -0.2
+   },
+   {
+    "start": 55.01,
+    "end": 56.37,
+    "text": "Winds light and variable.",
+    "nsp": 0.12,
+    "lp": -0.2
+   },
+   {
+    "start": 57.61,
+    "end": 61.75,
+    "text": "On Wednesday, cloudy skies early, a few showers developing later in the day.",
+    "nsp": 0.12,
+    "lp": -0.2
+   },
+   {
+    "start": 61.97,
+    "end": 63.21,
+    "text": "High 46.",
+    "nsp": 0.12,
+    "lp": -0.2
+   },
+   {
+    "start": 63.21,
+    "end": 69.31,
+    "text": "winds light and variable chance of rain 30% and Wednesday night a few showers",
+    "nsp": 0.2,
+    "lp": -0.23
+   },
+   {
+    "start": 69.31,
+    "end": 77.0,
+    "text": "early with clearing later at night low 28 chance of rain 30% our seven-day",
+    "nsp": 0.2,
+    "lp": -0.23
+   },
+   {
+    "start": 77.0,
+    "end": 92.2,
+    "text": "outlook traffic conditions around our area",
+    "nsp": 0.2,
+    "lp": -0.23
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Bob Geresti - What Child Is This.mp3",
+  "duration": 58.4006875,
+  "verdict": "VOICE",
+  "speech_s": 58.1,
+  "words": 21,
+  "hits": [
+   "color code",
+   "extended",
+   "forecast",
+   "in your area",
+   "precipitation",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 0.02,
+    "end": 55.01,
+    "text": "Extended forecast, showing any precipitation in your area.",
+    "nsp": 0.15,
+    "lp": -0.26
+   },
+   {
+    "start": 55.01,
+    "end": 58.09,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.15,
+    "lp": -0.26
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Trans-Siberian Orchestra - O Holy Night.mp3",
+  "duration": 89.869,
+  "verdict": "VOICE",
+  "speech_s": 54.9,
+  "words": 75,
+  "hits": [
+   "chance of",
+   "clear skies",
+   "doppler",
+   "high",
+   "low",
+   "miles per hour",
+   "outlook",
+   "radar",
+   "showers",
+   "snow",
+   "storm",
+   "warning",
+   "winds"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 2.9,
+    "text": "A winter storm warning is in effect for our area.",
+    "nsp": 0.01,
+    "lp": -0.19
+   },
+   {
+    "start": 20.14,
+    "end": 21.78,
+    "text": "Here's our local Doppler radar.",
+    "nsp": 0.01,
+    "lp": -0.19
+   },
+   {
+    "start": 22.28,
+    "end": 51.23,
+    "text": "Night. Snow along with gusty winds at times. Low, 24.",
+    "nsp": 0.01,
+    "lp": -0.19
+   },
+   {
+    "start": 51.69,
+    "end": 54.97,
+    "text": "Winds north-northwest at 20 to 30 miles per hour.",
+    "nsp": 0.01,
+    "lp": -0.19
+   },
+   {
+    "start": 55.84,
+    "end": 60.5,
+    "text": "For Sunday. Windy. Chance of snow showers in the morning. High, 30.",
+    "nsp": 0.01,
+    "lp": -0.19
+   },
+   {
+    "start": 60.68,
+    "end": 62.5,
+    "text": "Chance of snow, 40%.",
+    "nsp": 0.01,
+    "lp": -0.19
+   },
+   {
+    "start": 62.5,
+    "end": 66.93,
+    "text": "And Sunday night. Clear skies. Low, 20.",
+    "nsp": 0.01,
+    "lp": -0.19
+   },
+   {
+    "start": 67.21,
+    "end": 70.83,
+    "text": "Winds west-northwest at 15 to 25 miles per hour.",
+    "nsp": 0.01,
+    "lp": -0.19
+   },
+   {
+    "start": 72.17,
+    "end": 73.73,
+    "text": "Here's our seven-day outlook.",
+    "nsp": 0.01,
+    "lp": -0.33
+   },
+   {
+    "start": 82.22,
+    "end": 84.24,
+    "text": "Traffic congestion for our area.",
+    "nsp": 0.01,
+    "lp": -0.33
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Bob Geresti - O Holy Night.mp3",
+  "duration": 58.525,
+  "verdict": "VOICE",
+  "speech_s": 53.1,
+  "words": 44,
+  "hits": [
+   "36-hour",
+   "color code",
+   "coming up",
+   "conditions",
+   "forecast",
+   "in your area",
+   "national",
+   "precipitation",
+   "radar",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 1.68,
+    "end": 4.02,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.01,
+    "lp": -0.18
+   },
+   {
+    "start": 4.32,
+    "end": 6.32,
+    "text": "But first, the current local conditions.",
+    "nsp": 0.01,
+    "lp": -0.18
+   },
+   {
+    "start": 7.18,
+    "end": 27.35,
+    "text": "Your local 36-hour forecast from the National Weather Service.",
+    "nsp": 0.01,
+    "lp": -0.18
+   },
+   {
+    "start": 28.23,
+    "end": 53.64,
+    "text": "Local radar showing any precipitation in your area.",
+    "nsp": 0.01,
+    "lp": -0.18
+   },
+   {
+    "start": 54.36,
+    "end": 57.54,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.01,
+    "lp": -0.18
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Eric Tingstad And Nancy Rumbel - Celebration.mp3",
+  "duration": 56.893,
+  "verdict": "VOICE",
+  "speech_s": 53.0,
+  "words": 43,
+  "hits": [
+   "36-hour",
+   "color code",
+   "coming up",
+   "extended",
+   "forecast",
+   "in your area",
+   "national",
+   "precipitation",
+   "radar",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 0.21,
+    "end": 2.33,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.01,
+    "lp": -0.17
+   },
+   {
+    "start": 2.75,
+    "end": 6.47,
+    "text": "But first, the 36-hour forecast from the National Weather Service.",
+    "nsp": 0.01,
+    "lp": -0.17
+   },
+   {
+    "start": 7.53,
+    "end": 37.95,
+    "text": "The extended forecast.",
+    "nsp": 0.01,
+    "lp": -0.17
+   },
+   {
+    "start": 38.43,
+    "end": 52.11,
+    "text": "Current local radar showing any precipitation in your area.",
+    "nsp": 0.01,
+    "lp": -0.17
+   },
+   {
+    "start": 52.79,
+    "end": 55.87,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.01,
+    "lp": -0.17
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Steve Glotzer - Angels We Have Heard On High.mp3",
+  "duration": 88.837,
+  "verdict": "VOICE",
+  "speech_s": 51.8,
+  "words": 22,
+  "hits": [
+   "degrees",
+   "fair skies",
+   "forecast",
+   "rain",
+   "temperature"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 46.83,
+    "text": "The temperature is 55 degrees with light rain forecast.",
+    "nsp": 0.12,
+    "lp": -0.25
+   },
+   {
+    "start": 80.13,
+    "end": 85.11,
+    "text": "Expect fair skies Friday through Sunday with temperatures in the 40s on Friday.",
+    "nsp": 0.12,
+    "lp": -0.25
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Bob Geresti - Deck The Halls.mp3",
+  "duration": 88.885,
+  "verdict": "VOICE",
+  "speech_s": 47.7,
+  "words": 46,
+  "hits": [
+   "36-hour",
+   "color code",
+   "coming up",
+   "conditions",
+   "extended",
+   "forecast",
+   "national",
+   "radar",
+   "regional",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 1.3,
+    "end": 3.52,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.02,
+    "lp": -0.21
+   },
+   {
+    "start": 4.06,
+    "end": 6.08,
+    "text": "But first, the current local conditions.",
+    "nsp": 0.02,
+    "lp": -0.21
+   },
+   {
+    "start": 7.6,
+    "end": 12.46,
+    "text": "Regional conditions.",
+    "nsp": 0.02,
+    "lp": -0.21
+   },
+   {
+    "start": 21.65,
+    "end": 25.17,
+    "text": "Your local 36-hour forecast from the National Weather Service.",
+    "nsp": 0.02,
+    "lp": -0.21
+   },
+   {
+    "start": 25.95,
+    "end": 54.23,
+    "text": "The extended forecast.",
+    "nsp": 0.02,
+    "lp": -0.21
+   },
+   {
+    "start": 77.53,
+    "end": 84.31,
+    "text": "Interpretation and its movement or intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.02,
+    "lp": -0.21
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Eric Tingstad And Nancy Rumbel - O Holy Night.mp3",
+  "duration": 87.805,
+  "verdict": "VOICE",
+  "speech_s": 44.5,
+  "words": 52,
+  "hits": [
+   "36-hour",
+   "color code",
+   "coming up",
+   "conditions",
+   "extended",
+   "forecast",
+   "national",
+   "precipitation",
+   "radar",
+   "regional",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 0.94,
+    "end": 3.14,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.01,
+    "lp": -0.22
+   },
+   {
+    "start": 3.64,
+    "end": 5.7,
+    "text": "But first, the current local conditions.",
+    "nsp": 0.01,
+    "lp": -0.22
+   },
+   {
+    "start": 11.14,
+    "end": 12.08,
+    "text": "Regional conditions.",
+    "nsp": 0.01,
+    "lp": -0.22
+   },
+   {
+    "start": 21.11,
+    "end": 24.79,
+    "text": "Your local 36-hour forecast from the National Weather Service.",
+    "nsp": 0.01,
+    "lp": -0.22
+   },
+   {
+    "start": 25.41,
+    "end": 53.9,
+    "text": "The extended forecast.",
+    "nsp": 0.01,
+    "lp": -0.22
+   },
+   {
+    "start": 76.25,
+    "end": 80.01,
+    "text": "Showing any precipitation and its movement during the past 90 minutes.",
+    "nsp": 0.01,
+    "lp": -0.22
+   },
+   {
+    "start": 80.61,
+    "end": 84.01,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.01,
+    "lp": -0.22
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Russ Freeman - Jesu, Joy Of Mans Desiring.mp3",
+  "duration": 59.197,
+  "verdict": "VOICE",
+  "speech_s": 44.3,
+  "words": 47,
+  "hits": [
+   "36-hour",
+   "color code",
+   "coming up",
+   "conditions",
+   "forecast",
+   "in your area",
+   "national",
+   "precipitation",
+   "radar",
+   "regional",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 2.03,
+    "end": 4.37,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 4.69,
+    "end": 6.81,
+    "text": "But first, the current local conditions.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 7.95,
+    "end": 15.73,
+    "text": "These regional forecasts.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 24.3,
+    "end": 27.66,
+    "text": "Your local 36-hour forecast from the National Weather Service.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 28.46,
+    "end": 53.98,
+    "text": "Local radar showing any precipitation in your area.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 54.64,
+    "end": 57.86,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.01,
+    "lp": -0.2
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Liz Story - In The Bleak Midwinter.mp3",
+  "duration": 58.5326875,
+  "verdict": "VOICE",
+  "speech_s": 42.9,
+  "words": 44,
+  "hits": [
+   "36-hour",
+   "color code",
+   "coming up",
+   "extended",
+   "forecast",
+   "in your area",
+   "national",
+   "precipitation",
+   "radar",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 1.87,
+    "end": 8.01,
+    "text": "Coming up, a look at your local radar, but first, the 36-hour forecast from the National Weather Service.",
+    "nsp": 0.01,
+    "lp": -0.17
+   },
+   {
+    "start": 8.91,
+    "end": 39.46,
+    "text": "The extended forecast.",
+    "nsp": 0.01,
+    "lp": -0.17
+   },
+   {
+    "start": 50.53,
+    "end": 53.67,
+    "text": "The current local radar showing any precipitation in your area.",
+    "nsp": 0.01,
+    "lp": -0.17
+   },
+   {
+    "start": 54.37,
+    "end": 57.43,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.01,
+    "lp": -0.17
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Kostia - The Song Of The Evergreen - E.mp3",
+  "duration": 59.989,
+  "verdict": "VOICE",
+  "speech_s": 42.4,
+  "words": 42,
+  "hits": [
+   "36-hour",
+   "color code",
+   "coming up",
+   "extended",
+   "forecast",
+   "in your area",
+   "national",
+   "precipitation",
+   "radar",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 1.62,
+    "end": 3.7,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.02,
+    "lp": -0.16
+   },
+   {
+    "start": 4.14,
+    "end": 7.88,
+    "text": "But first, the 36-hour forecast from the National Weather Service.",
+    "nsp": 0.02,
+    "lp": -0.16
+   },
+   {
+    "start": 8.76,
+    "end": 39.33,
+    "text": "The extended forecast.",
+    "nsp": 0.02,
+    "lp": -0.16
+   },
+   {
+    "start": 50.62,
+    "end": 53.48,
+    "text": "Local radar showing any precipitation in your area.",
+    "nsp": 0.02,
+    "lp": -0.16
+   },
+   {
+    "start": 54.16,
+    "end": 57.26,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.02,
+    "lp": -0.16
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Eddie Reasoner - Snowy Holiday.mp3",
+  "duration": 118.837,
+  "verdict": "VOICE",
+  "speech_s": 40.8,
+  "words": 16,
+  "hits": [
+   "currently",
+   "degrees",
+   "extended",
+   "forecast",
+   "in your area",
+   "snow",
+   "your area"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.04,
+    "text": "Currently in your area, 34 degrees with light snow.",
+    "nsp": 0.09,
+    "lp": -0.22
+   },
+   {
+    "start": 68.2,
+    "end": 104.95,
+    "text": "Cast for your area or extended forecast.",
+    "nsp": 0.09,
+    "lp": -0.22
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "David Lanz - Improvisation On A Theme.mp3",
+  "duration": 89.389,
+  "verdict": "VOICE",
+  "speech_s": 40.5,
+  "words": 43,
+  "hits": [
+   "36-hour",
+   "color code",
+   "coming up",
+   "conditions",
+   "extended",
+   "forecast",
+   "in your area",
+   "precipitation",
+   "radar",
+   "regional",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.94,
+    "text": "Coming up, a look at your local radar, but first, the current local conditions.",
+    "nsp": 0.05,
+    "lp": -0.19
+   },
+   {
+    "start": 12.33,
+    "end": 26.58,
+    "text": "Special regional information. Regional forecast.",
+    "nsp": 0.05,
+    "lp": -0.19
+   },
+   {
+    "start": 35.23,
+    "end": 37.61,
+    "text": "Your local 36-hour forecast.",
+    "nsp": 0.05,
+    "lp": -0.19
+   },
+   {
+    "start": 67.77,
+    "end": 83.48,
+    "text": "Extended forecast. Any precipitation in your area.",
+    "nsp": 0.05,
+    "lp": -0.19
+   },
+   {
+    "start": 84.42,
+    "end": 87.6,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.05,
+    "lp": -0.19
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Eric Tingstad And Nancy Rumbel - Deck The Halls.mp3",
+  "duration": 58.9294375,
+  "verdict": "VOICE",
+  "speech_s": 37.3,
+  "words": 42,
+  "hits": [
+   "36-hour",
+   "color code",
+   "coming up",
+   "conditions",
+   "forecast",
+   "in your area",
+   "national",
+   "precipitation",
+   "radar",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 2.19,
+    "end": 4.55,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 4.87,
+    "end": 6.99,
+    "text": "But first, the current local conditions.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 14.99,
+    "end": 15.59,
+    "text": "Forecast.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 24.39,
+    "end": 27.83,
+    "text": "Your local 36-hour forecast from the National Weather Service.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 28.61,
+    "end": 54.14,
+    "text": "Any precipitation in your area.",
+    "nsp": 0.01,
+    "lp": -0.2
+   },
+   {
+    "start": 54.8,
+    "end": 58.04,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.01,
+    "lp": -0.2
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Ottmar Liebert - Jingle Bells.mp3",
+  "duration": 117.853,
+  "verdict": "VOICE",
+  "speech_s": 36.8,
+  "words": 6,
+  "hits": [
+   "extended",
+   "forecast",
+   "your area"
+  ],
+  "segments": [
+   {
+    "start": 67.63,
+    "end": 104.41,
+    "text": "for your area or extended forecast.",
+    "nsp": 0.12,
+    "lp": -0.3
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "David Wells - Deck The Halls.mp3",
+  "duration": 118.837,
+  "verdict": "VOICE",
+  "speech_s": 25.3,
+  "words": 53,
+  "hits": [
+   "chance of",
+   "cloudy",
+   "doppler",
+   "high",
+   "low",
+   "miles per hour",
+   "mostly",
+   "outlook",
+   "partly",
+   "radar",
+   "rain",
+   "showers",
+   "sunny",
+   "tonight",
+   "winds"
+  ],
+  "segments": [
+   {
+    "start": 11.63,
+    "end": 13.61,
+    "text": "Here's our local Doppler radar.",
+    "nsp": 0.02,
+    "lp": -0.21
+   },
+   {
+    "start": 63.77,
+    "end": 66.21,
+    "text": "Today, sunny, high, 33.",
+    "nsp": 0.02,
+    "lp": -0.21
+   },
+   {
+    "start": 66.65,
+    "end": 69.75,
+    "text": "Winds north-northwest at 5 to 10 miles per hour.",
+    "nsp": 0.02,
+    "lp": -0.21
+   },
+   {
+    "start": 71.67,
+    "end": 75.23,
+    "text": "For tonight, partly to mostly cloudy, low, 28.",
+    "nsp": 0.02,
+    "lp": -0.21
+   },
+   {
+    "start": 75.63,
+    "end": 78.35,
+    "text": "Winds northeast at 5 to 10 miles per hour.",
+    "nsp": 0.02,
+    "lp": -0.21
+   },
+   {
+    "start": 79.55,
+    "end": 82.99,
+    "text": "On Friday, afternoon showers, high, 39.",
+    "nsp": 0.02,
+    "lp": -0.21
+   },
+   {
+    "start": 83.43,
+    "end": 85.31,
+    "text": "Chance of rain, 70%.",
+    "nsp": 0.02,
+    "lp": -0.21
+   },
+   {
+    "start": 85.31,
+    "end": 89.47,
+    "text": "Our seven-day outlook.",
+    "nsp": 0.02,
+    "lp": -0.21
+   },
+   {
+    "start": 100.07,
+    "end": 102.09,
+    "text": "Traffic congestion for our area.",
+    "nsp": 0.02,
+    "lp": -0.21
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Liz Story - O Come Little Children.mp3",
+  "duration": 58.01225,
+  "verdict": "VOICE",
+  "speech_s": 25.1,
+  "words": 44,
+  "hits": [
+   "36-hour",
+   "color code",
+   "coming up",
+   "forecast",
+   "in your area",
+   "national",
+   "precipitation",
+   "radar",
+   "regional",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 2.26,
+    "end": 4.34,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.03,
+    "lp": -0.17
+   },
+   {
+    "start": 4.8,
+    "end": 8.36,
+    "text": "But first, the 36-hour forecast from the National Weather Service.",
+    "nsp": 0.03,
+    "lp": -0.17
+   },
+   {
+    "start": 29.35,
+    "end": 30.65,
+    "text": "Special regional information.",
+    "nsp": 0.03,
+    "lp": -0.17
+   },
+   {
+    "start": 31.15,
+    "end": 43.5,
+    "text": "Regional forecast.",
+    "nsp": 0.03,
+    "lp": -0.17
+   },
+   {
+    "start": 51.46,
+    "end": 54.36,
+    "text": "Local radar, showing any precipitation in your area.",
+    "nsp": 0.03,
+    "lp": -0.17
+   },
+   {
+    "start": 55.14,
+    "end": 58.02,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.03,
+    "lp": -0.17
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "David Foster - Carol Of The Bells.mp3",
+  "duration": 89.419625,
+  "verdict": "VOICE",
+  "speech_s": 24.1,
+  "words": 53,
+  "hits": [
+   "chance of",
+   "cloudy",
+   "conditions",
+   "doppler",
+   "high",
+   "low",
+   "miles per hour",
+   "overnight",
+   "partly",
+   "radar",
+   "rain",
+   "showers",
+   "tonight",
+   "winds"
+  ],
+  "segments": [
+   {
+    "start": 14.58,
+    "end": 16.18,
+    "text": "Our local Doppler radar.",
+    "nsp": 0.07,
+    "lp": -0.28
+   },
+   {
+    "start": 46.52,
+    "end": 48.3,
+    "text": "Today, abundant sunshine.",
+    "nsp": 0.07,
+    "lp": -0.28
+   },
+   {
+    "start": 48.52,
+    "end": 49.5,
+    "text": "High 35.",
+    "nsp": 0.07,
+    "lp": -0.28
+   },
+   {
+    "start": 50.14,
+    "end": 51.56,
+    "text": "Winds light and variable.",
+    "nsp": 0.07,
+    "lp": -0.28
+   },
+   {
+    "start": 54.49,
+    "end": 58.05,
+    "text": "For tonight, partly cloudy this evening with more clouds for overnight.",
+    "nsp": 0.07,
+    "lp": -0.28
+   },
+   {
+    "start": 58.33,
+    "end": 59.45,
+    "text": "Low 28.",
+    "nsp": 0.07,
+    "lp": -0.28
+   },
+   {
+    "start": 59.77,
+    "end": 62.49,
+    "text": "Winds northeast at 5 to 10 miles per hour.",
+    "nsp": 0.07,
+    "lp": -0.28
+   },
+   {
+    "start": 63.25,
+    "end": 65.51,
+    "text": "On Friday, afternoon showers.",
+    "nsp": 0.07,
+    "lp": -0.28
+   },
+   {
+    "start": 65.73,
+    "end": 66.75,
+    "text": "High 39.",
+    "nsp": 0.07,
+    "lp": -0.28
+   },
+   {
+    "start": 67.19,
+    "end": 69.05,
+    "text": "Chance of rain 70%.",
+    "nsp": 0.07,
+    "lp": -0.28
+   },
+   {
+    "start": 69.05,
+    "end": 72.8,
+    "text": "Our week ahead.",
+    "nsp": 0.07,
+    "lp": -0.28
+   },
+   {
+    "start": 81.8,
+    "end": 83.88,
+    "text": "Traffic conditions around our area.",
+    "nsp": 0.07,
+    "lp": -0.28
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Dean Shostak - Simple Gifts.mp3",
+  "duration": 59.245,
+  "verdict": "VOICE",
+  "speech_s": 24.0,
+  "words": 41,
+  "hits": [
+   "36-hour",
+   "color code",
+   "coming up",
+   "extended",
+   "forecast",
+   "in your area",
+   "national",
+   "precipitation",
+   "radar",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 0.08,
+    "end": 4.94,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.33,
+    "lp": -0.19
+   },
+   {
+    "start": 5.36,
+    "end": 9.1,
+    "text": "But first, the 36-hour forecast from the National Weather Service.",
+    "nsp": 0.33,
+    "lp": -0.19
+   },
+   {
+    "start": 39.63,
+    "end": 40.55,
+    "text": "Extended forecast.",
+    "nsp": 0.33,
+    "lp": -0.19
+   },
+   {
+    "start": 43.31,
+    "end": 54.74,
+    "text": "Local radar showing any precipitation in your area.",
+    "nsp": 0.33,
+    "lp": -0.19
+   },
+   {
+    "start": 55.42,
+    "end": 58.48,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.33,
+    "lp": -0.19
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Kurt Bestor - Il Est Ne Le Divin Enfant.mp3",
+  "duration": 58.549,
+  "verdict": "VOICE",
+  "speech_s": 23.1,
+  "words": 42,
+  "hits": [
+   "36-hour",
+   "color code",
+   "coming up",
+   "conditions",
+   "forecast",
+   "in your area",
+   "national",
+   "precipitation",
+   "radar",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 1.77,
+    "end": 3.77,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.06,
+    "lp": -0.15
+   },
+   {
+    "start": 3.77,
+    "end": 6.77,
+    "text": "But first, the current local conditions.",
+    "nsp": 0.06,
+    "lp": -0.15
+   },
+   {
+    "start": 15.45,
+    "end": 27.51,
+    "text": "Your local 36-hour forecast from the National Weather Service.",
+    "nsp": 0.06,
+    "lp": -0.15
+   },
+   {
+    "start": 51.62,
+    "end": 53.62,
+    "text": "Showing any precipitation in your area.",
+    "nsp": 0.06,
+    "lp": -0.15
+   },
+   {
+    "start": 53.62,
+    "end": 57.62,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.06,
+    "lp": -0.15
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Eddie Reasoner - Snowflake.mp3",
+  "duration": 89.821,
+  "verdict": "VOICE",
+  "speech_s": 12.0,
+  "words": 27,
+  "hits": [
+   "conditions",
+   "currently",
+   "degrees",
+   "fair skies",
+   "forecast",
+   "in your area",
+   "your area"
+  ],
+  "segments": [
+   {
+    "start": 0.72,
+    "end": 5.7,
+    "text": "Currently in your area, 26 degrees under fair skies.",
+    "nsp": 0.01,
+    "lp": -0.18
+   },
+   {
+    "start": 29.02,
+    "end": 30.66,
+    "text": "The forecast for your area.",
+    "nsp": 0.01,
+    "lp": -0.18
+   },
+   {
+    "start": 65.14,
+    "end": 70.54,
+    "text": "Expect fair skies on Tuesday and Wednesday, and on Thursday, expect wintry conditions.",
+    "nsp": 0.01,
+    "lp": -0.18
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Schonherz And Scott - Three Candles - H.mp3",
+  "duration": 59.821,
+  "verdict": "VOICE",
+  "speech_s": 11.5,
+  "words": 39,
+  "hits": [
+   "36-hour",
+   "color code",
+   "coming up",
+   "forecast",
+   "in your area",
+   "national",
+   "precipitation",
+   "radar",
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 1.71,
+    "end": 3.73,
+    "text": "Coming up, a look at your local radar.",
+    "nsp": 0.01,
+    "lp": -0.12
+   },
+   {
+    "start": 4.19,
+    "end": 7.75,
+    "text": "But first, the 36-hour forecast from the National Weather Service.",
+    "nsp": 0.01,
+    "lp": -0.12
+   },
+   {
+    "start": 50.91,
+    "end": 53.77,
+    "text": "Local radar, showing any precipitation in your area.",
+    "nsp": 0.01,
+    "lp": -0.12
+   },
+   {
+    "start": 54.57,
+    "end": 57.59,
+    "text": "Intensity is indicated by the color code at the top of the screen.",
+    "nsp": 0.01,
+    "lp": -0.12
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas-voice-forecast-specific",
+  "track": "Ottmar Liebert - Oh Du Frohliche.mp3",
+  "duration": 88.837,
+  "verdict": "VOICE",
+  "speech_s": 9.8,
+  "words": 23,
+  "hits": [
+   "degrees",
+   "fair skies",
+   "forecast",
+   "rain",
+   "temperature"
+  ],
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.92,
+    "text": "The temperature is 55 degrees, with heavy rain.",
+    "nsp": 0.08,
+    "lp": -0.22
+   },
+   {
+    "start": 46.04,
+    "end": 47.06,
+    "text": "Your forecast.",
+    "nsp": 0.08,
+    "lp": -0.22
+   },
+   {
+    "start": 80.16,
+    "end": 84.98,
+    "text": "Expect fair skies Friday through Sunday, with temperatures in the 40s on Friday.",
+    "nsp": 0.08,
+    "lp": -0.22
+   }
+  ],
+  "kind": "specific forecast"
+ },
+ {
+  "folder": "christmas-voice-segment-narration",
+  "track": "Teja Bell - The Ukrainian Bell Carol.mp3",
+  "duration": 179.4715625,
+  "verdict": "VOICE",
+  "speech_s": 1.5,
+  "words": 6,
+  "hits": [
+   "top of the screen"
+  ],
+  "segments": [
+   {
+    "start": 174.03,
+    "end": 175.49,
+    "text": "at the top of the screen.",
+    "nsp": 0.09,
+    "lp": -0.18
+   }
+  ],
+  "kind": "segment narration"
+ },
+ {
+  "folder": "christmas",
+  "track": "Bob Rafkin - Bring A Torch, Jeannette Isabella.mp3",
+  "duration": 118.477,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Bob Rafkin - We Wish You A Merry Christmas.mp3",
+  "duration": 58.885,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Chick Corea Elektric Band - God Rest Ye Merry Gentlemen.mp3",
+  "duration": 118.8404375,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "David Arkenstone - I Saw Three Ships.mp3",
+  "duration": 180.517,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "David Arkenstone - Waltz Of The Snowflakes.mp3",
+  "duration": 119.2595,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "David Arkenstone - We Three Kings.mp3",
+  "duration": 179.53175,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "David Benoit - Oh Tannenbaum.mp3",
+  "duration": 174.7954375,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "David Benoit - The Christmas Story.mp3",
+  "duration": 120.493,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "David Benoit - What Child Is This (Greensleeves).mp3",
+  "duration": 89.677,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "David Lanz - What Child Is This.mp3",
+  "duration": 59.7355625,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Dean Shostak - O Come All Ye Faithful.mp3",
+  "duration": 58.70325,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Dean Shostak - Silent Night.mp3",
+  "duration": 118.0210625,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Dean Shostak - The First Noel.mp3",
+  "duration": 118.429,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Eric Tingstad And Nancy Rumbel - Bring The Torch.mp3",
+  "duration": 59.197,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Eric Tingstad And Nancy Rumbel - It Came Upon A Midnight Clear.mp3",
+  "duration": 120.325,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Eric Tingstad And Nancy Rumbel - The First Nowell.mp3",
+  "duration": 60.469,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Evergreen - Do You Hear What I Hear.mp3",
+  "duration": 57.853,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Evergreen - O Holy Night.mp3",
+  "duration": 119.0261875,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Evergreen - O Little Town Of Bethlehem.mp3",
+  "duration": 118.645,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Jeanne Ricks - Steppin Home For The Holidays.mp3",
+  "duration": 118.045,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Jimmy Smith - God Rest Ye Merry Gentlemen.mp3",
+  "duration": 300.133,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Jimmy Smith - Jingle Bells.mp3",
+  "duration": 55.549,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "John Fahey - God Rest Ye Merry Gentlemen.mp3",
+  "duration": 55.357,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "John Fahey - Good King Wenceslas.mp3",
+  "duration": 55.82025,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "John Fahey - We Three Kings Of Orient Are.mp3",
+  "duration": 55.032,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "John Nilsen - Deck The Halls.mp3",
+  "duration": 88.885,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "John Nilsen - Hark The Herald Angels Sing.mp3",
+  "duration": 178.3791875,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "John Nilsen - It Came Upon A Midnight Clear.mp3",
+  "duration": 118.885,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Kenny G - Silent Night.mp3",
+  "duration": 179.424,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Kurt Bestor - Silent Night.mp3",
+  "duration": 57.805,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Liz Story - Bring A Torch Jeanette, Isabella.mp3",
+  "duration": 118.773875,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Mannheim Steamroller - Coventry Carol.mp3",
+  "duration": 56.701,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Mannheim Steamroller - Deck The Halls.mp3",
+  "duration": 56.653,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Mannheim Steamroller - God Rest Ye Merry Gentlemen (Rock).mp3",
+  "duration": 55.464,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Mannheim Steamroller - Good King Wenceslas.mp3",
+  "duration": 179.725,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Mannheim Steamroller - Wassail, Wassail.mp3",
+  "duration": 59.293,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Mannheim Steamroller - We Three Kings.mp3",
+  "duration": 119.221,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Mark Egan - What Child Is This.mp3",
+  "duration": 60.517,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Michael Colone - Holiday Kids.mp3",
+  "duration": 110.485,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Michael Jones - Carol Of The Bells - J.mp3",
+  "duration": 179.2235625,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Michael Jones - Good King Wenceslas.mp3",
+  "duration": 111.39175,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Nancy Rumbel - Patapan.mp3",
+  "duration": 90.085,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Ottmar Liebert - Deck The Halls (Alt).mp3",
+  "duration": 117.829,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Ottmar Liebert - Deck The Halls.mp3",
+  "duration": 118.981,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Ottmar Liebert - Poets And Angels.mp3",
+  "duration": 118.837,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Richard Searles And Gilbert Yslas - Greensleeves.mp3",
+  "duration": 29.593,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Richard Searles And Gilbert Yslas - We Wish You A Merry Christmas.mp3",
+  "duration": 59.5111875,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Steve Glotzer - Away In A Manger.mp3",
+  "duration": 118.477,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Steve Glotzer - It Came Upon A Midnight Clear.mp3",
+  "duration": 118.285,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "The Canadian Brass - Angels We Have Heard On High.mp3",
+  "duration": 119.3323125,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Various Artists - A Virgin Un-Spotted.mp3",
+  "duration": 58.837,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Various Artists - White Christmas.mp3",
+  "duration": 57.4929375,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Vince Guaraldi Trio - Christmas Time Is Here (Instrumental).mp3",
+  "duration": 117.997,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Vince Guaraldi Trio - Linus And Lucy.mp3",
+  "duration": 119.341,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Vince Guaraldi Trio - Skating.mp3",
+  "duration": 117.733,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Vince Guaraldi Trio - What Child Is This.mp3",
+  "duration": 119.245,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "William Ellwood - Return Of The Magi.mp3",
+  "duration": 56.82675,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "christmas",
+  "track": "Wind Machine - Jesu Joy Of Mans Desiring.mp3",
+  "duration": 59.5766875,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Brian Hughes - Cruisin Route 66.mp3",
+  "duration": 118.477,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Catch the Sun.mp3",
+  "duration": 97.08,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Crisp day.mp3",
+  "duration": 108.64,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Rolling Clouds.mp3",
+  "duration": 103.8,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Strong Breeze.mp3",
+  "duration": 222.48,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Trammell Starks - All I Need To Know.mp3",
+  "duration": 30.0408125,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Trammell Starks - Autumn Blue.mp3",
+  "duration": 119.533,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Trammell Starks - Broken Record.mp3",
+  "duration": 118.7399375,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Trammell Starks - Desert Nights.mp3",
+  "duration": 118.811875,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Trammell Starks - Im So Dizzy.mp3",
+  "duration": 30.0408125,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Trammell Starks - Rollercoaster Ride.mp3",
+  "duration": 118.837375,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Trammell Starks - Someday.mp3",
+  "duration": 89.341,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Trammell Starks - Something About You.mp3",
+  "duration": 87.5665625,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Trammell Starks - The End.mp3",
+  "duration": 30.0408125,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ },
+ {
+  "folder": "default",
+  "track": "Trammell Starks - The Only One For Me.mp3",
+  "duration": 118.981,
+  "verdict": "CLEAN",
+  "speech_s": 0,
+  "words": 0,
+  "hits": [],
+  "segments": [],
+  "kind": ""
+ }
+]

@@ -26,51 +26,25 @@ loudness, which is what makes one track jump out of the stream. Fix with
 | low | Vince Guaraldi Trio - Christmas Is Coming.mp3 | 16 | 11025 | 1 | 2.0 | 0.2 | -25.7 | -10.1 | **LOW** |
 | low | Vince Guaraldi Trio - O Tannenbaum.mp3 | 16 | 11025 | 1 | 2.0 | 0.2 | -29.2 | -14.0 | **LOW** |
 | low | Trammell Starks - Rainbeat.mp3 | 29 | 11025 | 1 | 2.0 | 0.4 | -16.8 | 0.2 | **LOW** **HOT** |
-| christmas | Bob Geresti - Angels We Have Heard On High.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -5.6 |  |
-| christmas | Bob Geresti - Deck The Halls.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -18.0 | -7.6 |  |
-| christmas | Bob Geresti - O Holy Night.mp3 | 320 | 48000 | 2 | 1.0 | 2.3 | -17.8 | -5.8 |  |
-| christmas | Bob Geresti - O Little Town Of Bethlehem-O Tannenbaum.mp3 | 320 | 48000 | 2 | 3.0 | 7.2 | -18.0 | -4.3 |  |
-| christmas | Bob Geresti - What Child Is This.mp3 | 320 | 48000 | 2 | 1.0 | 2.3 | -17.9 | -7.5 |  |
 | christmas | Bob Rafkin - Bring A Torch, Jeannette Isabella.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -3.3 |  |
-| christmas | Bob Rafkin - God Rest Ye Merry Gentleman.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -1.6 |  |
-| christmas | Bob Rafkin - Greensleeves.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -17.9 | -3.6 |  |
 | christmas | Bob Rafkin - We Wish You A Merry Christmas.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -18.0 | -2.9 |  |
 | christmas | Chick Corea Elektric Band - God Rest Ye Merry Gentlemen.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -3.6 |  |
 | christmas | David Arkenstone - I Saw Three Ships.mp3 | 320 | 48000 | 2 | 3.0 | 7.2 | -18.0 | -9.5 |  |
 | christmas | David Arkenstone - Waltz Of The Snowflakes.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -5.3 |  |
 | christmas | David Arkenstone - We Three Kings.mp3 | 320 | 48000 | 2 | 3.0 | 7.2 | -18.0 | -5.6 |  |
-| christmas | David Benoit - O Holy Night, Little Drummer Boy.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -5.7 |  |
 | christmas | David Benoit - Oh Tannenbaum.mp3 | 320 | 48000 | 2 | 2.9 | 7.0 | -18.0 | -5.7 |  |
 | christmas | David Benoit - The Christmas Story.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -17.9 | -8.4 |  |
-| christmas | David Benoit - We Three Kings.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -17.9 | -3.6 |  |
 | christmas | David Benoit - What Child Is This (Greensleeves).mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -18.0 | -7.8 |  |
-| christmas | David Foster - Carol Of The Bells.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -17.9 | -3.0 |  |
-| christmas | David Lanz - Improvisation On A Theme.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -17.9 | -6.3 |  |
 | christmas | David Lanz - What Child Is This.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -8.0 |  |
-| christmas | David Lanz And Paul Speer - O Holy Night.mp3 | 320 | 48000 | 2 | 2.9 | 7.0 | -18.0 | -4.6 |  |
-| christmas | David Wells - Deck The Halls.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -2.0 |  |
 | christmas | Dean Shostak - O Come All Ye Faithful.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -18.0 | -8.2 |  |
 | christmas | Dean Shostak - Silent Night.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -6.0 |  |
-| christmas | Dean Shostak - Simple Gifts.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -6.0 |  |
 | christmas | Dean Shostak - The First Noel.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -10.2 |  |
-| christmas | Eddie Reasoner - Seasons Change.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -7.0 |  |
-| christmas | Eddie Reasoner - Snowflake.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -18.0 | -1.5 |  |
-| christmas | Eddie Reasoner - Snowy Holiday.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -3.6 |  |
-| christmas | Eric Tingstad And Nancy Rumbel - Ave Maria.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -6.2 |  |
 | christmas | Eric Tingstad And Nancy Rumbel - Bring The Torch.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -9.5 |  |
-| christmas | Eric Tingstad And Nancy Rumbel - Celebration.mp3 | 320 | 48000 | 2 | 0.9 | 2.3 | -17.9 | -7.5 |  |
-| christmas | Eric Tingstad And Nancy Rumbel - Deck The Halls.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -7.3 |  |
-| christmas | Eric Tingstad And Nancy Rumbel - Good King Wenceslas - M.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -7.0 |  |
 | christmas | Eric Tingstad And Nancy Rumbel - It Came Upon A Midnight Clear.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -6.3 |  |
-| christmas | Eric Tingstad And Nancy Rumbel - Jesu, Joy Of Mans Desiring.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -6.0 |  |
-| christmas | Eric Tingstad And Nancy Rumbel - Jingle Bells.mp3 | 320 | 48000 | 2 | 3.0 | 7.1 | -18.0 | -7.3 |  |
-| christmas | Eric Tingstad And Nancy Rumbel - O Holy Night.mp3 | 320 | 48000 | 2 | 1.5 | 3.5 | -18.0 | -7.5 |  |
 | christmas | Eric Tingstad And Nancy Rumbel - The First Nowell.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -8.8 |  |
 | christmas | Evergreen - Do You Hear What I Hear.mp3 | 320 | 48000 | 2 | 1.0 | 2.3 | -18.0 | -1.5 |  |
 | christmas | Evergreen - O Holy Night.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -8.0 |  |
 | christmas | Evergreen - O Little Town Of Bethlehem.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -6.5 |  |
-| christmas | George Howard - The First Noel.mp3 | 320 | 48000 | 2 | 3.0 | 7.2 | -17.9 | -4.8 |  |
-| christmas | Jeanne Ricks - Silent Night.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -6.5 |  |
 | christmas | Jeanne Ricks - Steppin Home For The Holidays.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -4.4 |  |
 | christmas | Jimmy Smith - God Rest Ye Merry Gentlemen.mp3 | 320 | 48000 | 2 | 5.0 | 12.0 | -17.9 | -6.6 |  |
 | christmas | Jimmy Smith - Jingle Bells.mp3 | 320 | 48000 | 2 | 0.9 | 2.2 | -18.0 | -1.5 |  |
@@ -80,15 +54,9 @@ loudness, which is what makes one track jump out of the stream. Fix with
 | christmas | John Nilsen - Deck The Halls.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -18.1 | -6.9 |  |
 | christmas | John Nilsen - Hark The Herald Angels Sing.mp3 | 320 | 48000 | 2 | 3.0 | 7.1 | -18.0 | -1.4 |  |
 | christmas | John Nilsen - It Came Upon A Midnight Clear.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -7.9 |  |
-| christmas | Kenny G - Away In A Manger.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.1 | -8.2 |  |
 | christmas | Kenny G - Silent Night.mp3 | 320 | 48000 | 2 | 3.0 | 7.2 | -18.0 | -5.3 |  |
-| christmas | Kostia - The Song Of The Evergreen - E.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -3.9 |  |
-| christmas | Kurt Bestor - Il Est Ne Le Divin Enfant.mp3 | 320 | 48000 | 2 | 1.0 | 2.3 | -18.0 | -1.5 |  |
 | christmas | Kurt Bestor - Silent Night.mp3 | 320 | 48000 | 2 | 1.0 | 2.3 | -18.0 | -6.9 |  |
 | christmas | Liz Story - Bring A Torch Jeanette, Isabella.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -17.9 | -1.7 |  |
-| christmas | Liz Story - In The Bleak Midwinter.mp3 | 320 | 48000 | 2 | 1.0 | 2.3 | -17.9 | -4.9 |  |
-| christmas | Liz Story - O Come Little Children.mp3 | 320 | 48000 | 2 | 1.0 | 2.3 | -17.9 | -5.7 |  |
-| christmas | Liz Story - Wassail Song (Here We Come, A-Wassailing).mp3 | 320 | 48000 | 2 | 1.5 | 3.5 | -18.0 | -6.3 |  |
 | christmas | Mannheim Steamroller - Coventry Carol.mp3 | 320 | 48000 | 2 | 0.9 | 2.3 | -18.0 | -1.2 |  |
 | christmas | Mannheim Steamroller - Deck The Halls.mp3 | 320 | 48000 | 2 | 0.9 | 2.3 | -18.0 | -3.6 |  |
 | christmas | Mannheim Steamroller - God Rest Ye Merry Gentlemen (Rock).mp3 | 320 | 48000 | 2 | 0.9 | 2.2 | -18.0 | -4.2 |  |
@@ -96,36 +64,18 @@ loudness, which is what makes one track jump out of the stream. Fix with
 | christmas | Mannheim Steamroller - Wassail, Wassail.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -18.0 | -7.6 |  |
 | christmas | Mannheim Steamroller - We Three Kings.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -17.9 | -7.5 |  |
 | christmas | Mark Egan - What Child Is This.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -18.0 | -3.7 |  |
-| christmas | Michael Colone - Holiday Dance.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -4.6 |  |
 | christmas | Michael Colone - Holiday Kids.mp3 | 320 | 48000 | 2 | 1.8 | 4.4 | -18.0 | -6.5 |  |
 | christmas | Michael Jones - Carol Of The Bells - J.mp3 | 320 | 48000 | 2 | 3.0 | 7.2 | -18.0 | -7.5 |  |
 | christmas | Michael Jones - Good King Wenceslas.mp3 | 320 | 48000 | 2 | 1.9 | 4.5 | -17.9 | -8.2 |  |
 | christmas | Nancy Rumbel - Patapan.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -18.0 | -12.1 |  |
 | christmas | Ottmar Liebert - Deck The Halls (Alt).mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -1.5 |  |
 | christmas | Ottmar Liebert - Deck The Halls.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -3.6 |  |
-| christmas | Ottmar Liebert - Jingle Bells.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -2.0 |  |
-| christmas | Ottmar Liebert - O Christmas Tree.mp3 | 320 | 48000 | 2 | 1.5 | 3.5 | -18.0 | -1.8 |  |
-| christmas | Ottmar Liebert - Oh Du Frohliche.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -18.0 | -3.9 |  |
 | christmas | Ottmar Liebert - Poets And Angels.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -3.0 |  |
-| christmas | Ottmar Liebert - We Wish U A Merry Christmas.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -2.4 |  |
-| christmas | Peter Buffett - What Child Is This.mp3 | 320 | 48000 | 2 | 3.0 | 7.2 | -18.0 | -7.2 |  |
 | christmas | Richard Searles And Gilbert Yslas - Greensleeves.mp3 | 320 | 48000 | 2 | 0.5 | 1.2 | -17.8 | -9.4 |  |
 | christmas | Richard Searles And Gilbert Yslas - We Wish You A Merry Christmas.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -7.3 |  |
-| christmas | Russ Freeman - Jesu, Joy Of Mans Desiring.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -4.1 |  |
-| christmas | Schonherz And Scott - Three Candles - H.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -7.7 |  |
-| christmas | Spencer Brewer - Ukrainian Carol.mp3 | 320 | 48000 | 2 | 3.0 | 7.2 | -18.0 | -7.4 |  |
-| christmas | Steve Glotzer - Angels We Have Heard On High.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -18.1 | -5.0 |  |
 | christmas | Steve Glotzer - Away In A Manger.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -3.1 |  |
-| christmas | Steve Glotzer - Deck The Halls.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.1 | -6.9 |  |
-| christmas | Steve Glotzer - God Rest Ye Merry Gentlemen.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -3.6 |  |
-| christmas | Steve Glotzer - Hark The Herald Angels Sing.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -3.0 |  |
 | christmas | Steve Glotzer - It Came Upon A Midnight Clear.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -3.6 |  |
-| christmas | Steve Glotzer - We Wish You A Merry Christmas.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -6.3 |  |
-| christmas | Teja Bell - The Ukrainian Bell Carol.mp3 | 320 | 48000 | 2 | 3.0 | 7.2 | -18.0 | -8.7 |  |
 | christmas | The Canadian Brass - Angels We Have Heard On High.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -6.1 |  |
-| christmas | Trans-Siberian Orchestra - Christmas Eve-Sarajevo 12-24 (Instrumental).mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -17.9 | -5.0 |  |
-| christmas | Trans-Siberian Orchestra - Christmas Jazz.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -4.7 |  |
-| christmas | Trans-Siberian Orchestra - O Holy Night.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -18.0 | -2.8 |  |
 | christmas | Various Artists - A Virgin Un-Spotted.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -18.0 | -6.3 |  |
 | christmas | Various Artists - White Christmas.mp3 | 320 | 48000 | 2 | 1.0 | 2.3 | -17.9 | -8.6 |  |
 | christmas | Vince Guaraldi Trio - Christmas Time Is Here (Instrumental).mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -1.8 |  |
@@ -134,6 +84,56 @@ loudness, which is what makes one track jump out of the stream. Fix with
 | christmas | Vince Guaraldi Trio - What Child Is This.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -1.5 |  |
 | christmas | William Ellwood - Return Of The Magi.mp3 | 320 | 48000 | 2 | 0.9 | 2.3 | -17.9 | -8.6 |  |
 | christmas | Wind Machine - Jesu Joy Of Mans Desiring.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -8.3 |  |
+| christmas-voice-forecast-specific | Bob Rafkin - God Rest Ye Merry Gentleman.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -1.6 |  |
+| christmas-voice-forecast-specific | Bob Rafkin - Greensleeves.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -17.9 | -3.6 |  |
+| christmas-voice-forecast-specific | David Foster - Carol Of The Bells.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -17.9 | -3.0 |  |
+| christmas-voice-forecast-specific | David Wells - Deck The Halls.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -2.0 |  |
+| christmas-voice-forecast-specific | Eddie Reasoner - Seasons Change.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -7.0 |  |
+| christmas-voice-forecast-specific | Eddie Reasoner - Snowflake.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -18.0 | -1.5 |  |
+| christmas-voice-forecast-specific | Eddie Reasoner - Snowy Holiday.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -3.6 |  |
+| christmas-voice-forecast-specific | Jeanne Ricks - Silent Night.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -6.5 |  |
+| christmas-voice-forecast-specific | Michael Colone - Holiday Dance.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -4.6 |  |
+| christmas-voice-forecast-specific | Ottmar Liebert - O Christmas Tree.mp3 | 320 | 48000 | 2 | 1.5 | 3.5 | -18.0 | -1.8 |  |
+| christmas-voice-forecast-specific | Ottmar Liebert - Oh Du Frohliche.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -18.0 | -3.9 |  |
+| christmas-voice-forecast-specific | Ottmar Liebert - We Wish U A Merry Christmas.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -2.4 |  |
+| christmas-voice-forecast-specific | Steve Glotzer - Angels We Have Heard On High.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -18.1 | -5.0 |  |
+| christmas-voice-forecast-specific | Steve Glotzer - Deck The Halls.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.1 | -6.9 |  |
+| christmas-voice-forecast-specific | Steve Glotzer - God Rest Ye Merry Gentlemen.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -3.6 |  |
+| christmas-voice-forecast-specific | Steve Glotzer - Hark The Herald Angels Sing.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -3.0 |  |
+| christmas-voice-forecast-specific | Steve Glotzer - We Wish You A Merry Christmas.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -6.3 |  |
+| christmas-voice-forecast-specific | Trans-Siberian Orchestra - Christmas Eve-Sarajevo 12-24 (Instrumental).mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -17.9 | -5.0 |  |
+| christmas-voice-forecast-specific | Trans-Siberian Orchestra - Christmas Jazz.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -4.7 |  |
+| christmas-voice-forecast-specific | Trans-Siberian Orchestra - O Holy Night.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -18.0 | -2.8 |  |
+| christmas-voice-segment-narration | Bob Geresti - Angels We Have Heard On High.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -5.6 |  |
+| christmas-voice-segment-narration | Bob Geresti - Deck The Halls.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -18.0 | -7.6 |  |
+| christmas-voice-segment-narration | Bob Geresti - O Holy Night.mp3 | 320 | 48000 | 2 | 1.0 | 2.3 | -17.8 | -5.8 |  |
+| christmas-voice-segment-narration | Bob Geresti - O Little Town Of Bethlehem-O Tannenbaum.mp3 | 320 | 48000 | 2 | 3.0 | 7.2 | -18.0 | -4.3 |  |
+| christmas-voice-segment-narration | Bob Geresti - What Child Is This.mp3 | 320 | 48000 | 2 | 1.0 | 2.3 | -17.9 | -7.5 |  |
+| christmas-voice-segment-narration | David Benoit - O Holy Night, Little Drummer Boy.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -5.7 |  |
+| christmas-voice-segment-narration | David Benoit - We Three Kings.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -17.9 | -3.6 |  |
+| christmas-voice-segment-narration | David Lanz - Improvisation On A Theme.mp3 | 320 | 48000 | 2 | 1.5 | 3.6 | -17.9 | -6.3 |  |
+| christmas-voice-segment-narration | David Lanz And Paul Speer - O Holy Night.mp3 | 320 | 48000 | 2 | 2.9 | 7.0 | -18.0 | -4.6 |  |
+| christmas-voice-segment-narration | Dean Shostak - Simple Gifts.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -6.0 |  |
+| christmas-voice-segment-narration | Eric Tingstad And Nancy Rumbel - Ave Maria.mp3 | 320 | 48000 | 2 | 2.0 | 4.8 | -18.0 | -6.2 |  |
+| christmas-voice-segment-narration | Eric Tingstad And Nancy Rumbel - Celebration.mp3 | 320 | 48000 | 2 | 0.9 | 2.3 | -17.9 | -7.5 |  |
+| christmas-voice-segment-narration | Eric Tingstad And Nancy Rumbel - Deck The Halls.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -7.3 |  |
+| christmas-voice-segment-narration | Eric Tingstad And Nancy Rumbel - Good King Wenceslas - M.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -7.0 |  |
+| christmas-voice-segment-narration | Eric Tingstad And Nancy Rumbel - Jesu, Joy Of Mans Desiring.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -6.0 |  |
+| christmas-voice-segment-narration | Eric Tingstad And Nancy Rumbel - Jingle Bells.mp3 | 320 | 48000 | 2 | 3.0 | 7.1 | -18.0 | -7.3 |  |
+| christmas-voice-segment-narration | Eric Tingstad And Nancy Rumbel - O Holy Night.mp3 | 320 | 48000 | 2 | 1.5 | 3.5 | -18.0 | -7.5 |  |
+| christmas-voice-segment-narration | George Howard - The First Noel.mp3 | 320 | 48000 | 2 | 3.0 | 7.2 | -17.9 | -4.8 |  |
+| christmas-voice-segment-narration | Kenny G - Away In A Manger.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.1 | -8.2 |  |
+| christmas-voice-segment-narration | Kostia - The Song Of The Evergreen - E.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -3.9 |  |
+| christmas-voice-segment-narration | Kurt Bestor - Il Est Ne Le Divin Enfant.mp3 | 320 | 48000 | 2 | 1.0 | 2.3 | -18.0 | -1.5 |  |
+| christmas-voice-segment-narration | Liz Story - In The Bleak Midwinter.mp3 | 320 | 48000 | 2 | 1.0 | 2.3 | -17.9 | -4.9 |  |
+| christmas-voice-segment-narration | Liz Story - O Come Little Children.mp3 | 320 | 48000 | 2 | 1.0 | 2.3 | -17.9 | -5.7 |  |
+| christmas-voice-segment-narration | Liz Story - Wassail Song (Here We Come, A-Wassailing).mp3 | 320 | 48000 | 2 | 1.5 | 3.5 | -18.0 | -6.3 |  |
+| christmas-voice-segment-narration | Ottmar Liebert - Jingle Bells.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -2.0 |  |
+| christmas-voice-segment-narration | Peter Buffett - What Child Is This.mp3 | 320 | 48000 | 2 | 3.0 | 7.2 | -18.0 | -7.2 |  |
+| christmas-voice-segment-narration | Russ Freeman - Jesu, Joy Of Mans Desiring.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -4.1 |  |
+| christmas-voice-segment-narration | Schonherz And Scott - Three Candles - H.mp3 | 320 | 48000 | 2 | 1.0 | 2.4 | -17.9 | -7.7 |  |
+| christmas-voice-segment-narration | Spencer Brewer - Ukrainian Carol.mp3 | 320 | 48000 | 2 | 3.0 | 7.2 | -18.0 | -7.4 |  |
+| christmas-voice-segment-narration | Teja Bell - The Ukrainian Bell Carol.mp3 | 320 | 48000 | 2 | 3.0 | 7.2 | -18.0 | -8.7 |  |
 | default | Brian Hughes - Cruisin Route 66.mp3 | 320 | 48000 | 2 | 2.0 | 4.7 | -18.0 | -4.0 |  |
 | default | Catch the Sun.mp3 | 320 | 48000 | 2 | 1.6 | 3.9 | -18.0 | -8.2 |  |
 | default | Crisp day.mp3 | 320 | 48000 | 2 | 1.8 | 4.3 | -17.9 | -8.0 |  |
@@ -152,6 +152,8 @@ loudness, which is what makes one track jump out of the stream. Fix with
 
 ## Summary
 
-- **christmas**: 108 tracks, 0 low bitrate, 456 MB, loudness -18.1 to -17.8 LUFS (0 dB spread)
+- **christmas**: 58 tracks, 0 low bitrate, 241 MB, loudness -18.1 to -17.8 LUFS (0 dB spread)
+- **christmas-voice-forecast-specific**: 20 tracks, 0 low bitrate, 87 MB, loudness -18.1 to -17.9 LUFS (0 dB spread)
+- **christmas-voice-segment-narration**: 30 tracks, 0 low bitrate, 128 MB, loudness -18.1 to -17.8 LUFS (0 dB spread)
 - **default**: 15 tracks, 0 low bitrate, 61 MB, loudness -18.1 to -17.9 LUFS (0 dB spread)
 - **low**: 18 tracks, 18 low bitrate, 4 MB, loudness -37.6 to -16.8 LUFS (21 dB spread)
